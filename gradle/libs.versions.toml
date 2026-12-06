@@ -2,7 +2,7 @@
 dokka = "2.3.0"
 jacoco = "0.8.16"
 konf = "1.1.2"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotest = "6.2.4"
 
 [libraries]
