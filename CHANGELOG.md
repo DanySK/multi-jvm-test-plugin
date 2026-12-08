@@ -1,3 +1,20 @@
+## [4.5.15](https://github.com/DanySK/multi-jvm-test-plugin/compare/4.5.14...4.5.15) (2026-12-08)
+
+### Dependency updates
+
+* **deps:** update dependency io.github.classgraph:classgraph to v4.8.201 ([#1260](https://github.com/DanySK/multi-jvm-test-plugin/issues/1260)) ([f39de40](https://github.com/DanySK/multi-jvm-test-plugin/commit/f39de4018dc652fb464306b30cd34f0b5eeb8984))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1266](https://github.com/DanySK/multi-jvm-test-plugin/issues/1266)) ([ea338c5](https://github.com/DanySK/multi-jvm-test-plugin/commit/ea338c59a2392e2b821d586a9ecc357733593686))
+* **deps:** update node.js to 26.14 ([#1264](https://github.com/DanySK/multi-jvm-test-plugin/issues/1264)) ([3618e3c](https://github.com/DanySK/multi-jvm-test-plugin/commit/3618e3c5523667d4c7ac3ce1b7113b9e80731d16))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#1261](https://github.com/DanySK/multi-jvm-test-plugin/issues/1261)) ([311a0e9](https://github.com/DanySK/multi-jvm-test-plugin/commit/311a0e9c555bf91189dd22dbfe8ee92c29f6401d))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#1268](https://github.com/DanySK/multi-jvm-test-plugin/issues/1268)) ([9d6d238](https://github.com/DanySK/multi-jvm-test-plugin/commit/9d6d2386683fc5e5967b42d95046b863a3241db0))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1265](https://github.com/DanySK/multi-jvm-test-plugin/issues/1265)) ([73d1d98](https://github.com/DanySK/multi-jvm-test-plugin/commit/73d1d98d6d573f3b0d87e51f06a809cb6d5728b8))
+
 ## [4.5.14](https://github.com/DanySK/multi-jvm-test-plugin/compare/4.5.13...4.5.14) (2026-11-27)
 
 ### Dependency updates
