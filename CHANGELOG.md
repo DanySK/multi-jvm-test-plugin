@@ -1,3 +1,13 @@
+## [4.5.16](https://github.com/DanySK/multi-jvm-test-plugin/compare/4.5.15...4.5.16) (2026-12-10)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#1272](https://github.com/DanySK/multi-jvm-test-plugin/issues/1272)) ([3cfc8ce](https://github.com/DanySK/multi-jvm-test-plugin/commit/3cfc8ce670eda147083923b3eb8e873d0fdb166b))
+* **deps:** update node.js to 26.15 ([#1271](https://github.com/DanySK/multi-jvm-test-plugin/issues/1271)) ([c40ae6e](https://github.com/DanySK/multi-jvm-test-plugin/commit/c40ae6e852fce48d290eb0e2a09fcd4f61fb5381))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1267](https://github.com/DanySK/multi-jvm-test-plugin/issues/1267)) ([47e7f2b](https://github.com/DanySK/multi-jvm-test-plugin/commit/47e7f2b57af43247acc533b65880bd935d2f9a2d))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#1269](https://github.com/DanySK/multi-jvm-test-plugin/issues/1269)) ([8fdb708](https://github.com/DanySK/multi-jvm-test-plugin/commit/8fdb7085218a241fdf72e3db0eadce04b8a9ce27))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#1270](https://github.com/DanySK/multi-jvm-test-plugin/issues/1270)) ([1ac1b4b](https://github.com/DanySK/multi-jvm-test-plugin/commit/1ac1b4b80d48f059bce6d1f6fe6757d69259a444))
+
 ## [4.5.15](https://github.com/DanySK/multi-jvm-test-plugin/compare/4.5.14...4.5.15) (2026-12-08)
 
 ### Dependency updates
